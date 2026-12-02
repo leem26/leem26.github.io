@@ -19,6 +19,7 @@ I study SNAP, WIC, and school meals, including how benefit amounts, remote servi
 - The 2021 SNAP benefit increase, food security, and diet quality in Massachusetts ([_Nutrients_ 2026](/publications/#poole2026changes))
 - Simpler SNAP recertification and uninterrupted access to benefits ([_JAMA Netw Open_ 2022](/publications/#kenney2022simplification))
 - Caregivers' views on using WIC and SNAP together ([_AJPH_ 2025](/publications/#gago2025struggle))
+- An overview of reviews on food, income, and health support programs and nutrition among US children and families ([_Nutrients_ 2026](/publications/#leung2026food))
 
 ### Cash transfers and anti-poverty policy
 
