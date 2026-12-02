@@ -1,5 +1,5 @@
-# CV content in RenderCV format (https://docs.rendercv.com). Used by the /cv/ page and by
-# .github/workflows/render-cv.yml, which regenerates the PDF whenever this file changes.
+# CV content in RenderCV format (https://docs.rendercv.com). Used by the /cv/ page only; the
+# downloadable PDF (assets/pdf/Lee_Matthew_CV.pdf) is maintained by hand, not generated from this file.
 cv:
   name: Matthew M. Lee, PhD
   headline: Population Health Scientist
@@ -81,7 +81,7 @@ cv:
       start_date: 2024-08
       end_date: 2025-07
       highlights:
-      - Estimated causal effects of social policies on health and nutrition using observational and experimental data, high-performance computing, and econometric methods, including COVID-19 county-level policies and child cardiometabolic health (restricted Census data) and state paid family leave and perinatal health.
+      - Estimated causal effects of social policies on health and nutrition using observational and experimental data, high-performance computing, and econometric methods, including COVID-19 county-level policies and child food insecurity and health (restricted-use NHIS data through an FSRDC) and state paid family leave and perinatal health.
       - Led independent analyses of COVID-19 waivers for SNAP and WIC on administrative burden and program utilization, and of adherence to US dietary guidelines and child health trajectories through adolescence.
     - company: Harvard T.H. Chan School of Public Health
       position: Nutrition Policy Researcher, Department of Nutrition
@@ -108,6 +108,44 @@ cv:
       - Supported analyses for the Fit Study, a three-year cluster-randomized trial of BMI screening and reporting.
       - Led spatial analyses of targeted beverage marketing in San Francisco and spillover effects of physical education lawsuits on California district PE policies.
     Publications:
+    - title: 'Behavioral strategies to increase take-up of health-promoting anti-poverty benefits: A randomized pilot trial and mixed-methods evaluation among California WIC'
+      authors:
+      - '**Lee MM**'
+      - Jackson KE
+      - Fernández-Viña N
+      - Dougan SS
+      - Gosliner W
+      - Hamad R
+      - White JS
+      - de Trinidad Young M
+      - Fernald LCH
+      journal: Preventive Medicine Reports
+      publisher: Preventive Medicine Reports (in press)
+      date: '2026'
+    - title: The association of pandemic-era county policies with mental healthcare utilization among US adults
+      authors:
+      - Jackson KE
+      - Wright E
+      - Wang G
+      - Dore EC
+      - '**Lee MM**'
+      - Pletcher MJ
+      - Carton TW
+      - Hamad R
+      journal: BMJ Public Health
+      publisher: BMJ Public Health (in press)
+      date: '2026'
+    - title: Transitioning From Pre-Packaged to Scratch-Cooked School Meals Promotes Fruit and Vegetable Consumption Among Schoolchildren
+      authors:
+      - Chapman LE
+      - Richardson SA
+      - Rimm EB
+      - Gortmaker SL
+      - '**Lee MM**'
+      - Cohen JFW
+      journal: Journal of School Health
+      publisher: Journal of School Health (in press)
+      date: '2026'
     - title: Remote Services, Benefits, and Program Retention Changes Among Young Children in WIC
       authors:
       - Kenney EL†
@@ -542,10 +580,8 @@ cv:
       doi: 10.2105/AJPH.2019.304971
       url: https://doi.org/10.2105/AJPH.2019.304971
     Works in Review:
-    - bullet: '**Lee MM**, Jackson KE, Fernández-Viña N, Dougan SS, Gosliner W, Hamad R, White JS, de Trinidad Young M, Fernald LCH. Behavioral strategies to increase take-up of health-promoting anti-poverty benefits: A randomized pilot trial and mixed-methods evaluation among California WIC. *Under review at Prev Med.*'
     - bullet: 'Dore EC†, **Lee MM†**, Jackson KE, Carton T, Pletcher M, Hamad R. Impacts of county-level COVID-19 policies on child food insecurity and health: findings from the National Health Interview Survey. *Under review at Milbank Q.*'
     - bullet: 'Dore EC, **Lee MM**, Jackson KE, Carton T, Pletcher MJ, Hamad R. Association between County-Level COVID-19 Policies and Adult Health: Findings from the National Health Interview Survey. *Under review at Public Health Reports.*'
-    - bullet: Jackson KE, Wright E, Wang G, Dore EC, **Lee MM**, Pletcher MJ, Carton TW, Hamad R. The association of pandemic-era county policies with mental healthcare utilization among US adults. *Under review at Am J Public Health.*
     Reports and Briefs:
     - bullet: 'Stelson EA, **Lee MM**, Poole MK. What keeps us up at night: Reflections from a lost generation of scientists. *The Milbank Quarterly* (June 2025).'
     Presentations:

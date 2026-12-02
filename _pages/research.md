@@ -27,7 +27,7 @@ I study whether income support and paid leave improve health, and how to help el
 - Unconditional cash transfers improved diet quantity and quality in a randomized study in Chelsea, MA ([_Nature Food_ 2026](/publications/#lee2026randomized))
 - State paid family leave and perinatal health ([_Pediatrics_ 2026](/publications/#lee2026impacts))
 - A rapid review of economic assistance models for food security and diet quality ([_Health Affairs_ 2025](/publications/#poole2025understanding))
-- A randomized pilot of behavioral strategies to increase EITC take-up among California WIC participants ([under review](/publications/#lee2026behavioral))
+- A randomized pilot of behavioral strategies to increase EITC take-up among California WIC participants ([_Prev Med Rep_ 2026](/publications/#lee2026behavioral))
 
 ### Sugar-sweetened beverage taxes and food marketing
 
@@ -49,6 +49,7 @@ I have used the Childhood Obesity Interventions Cost-Effectiveness Study (CHOICE
 ### Diet quality in children and adolescents
 
 - Changes in Healthy Eating Index-2020 scores and BMI among adolescents ([_J Nutr_ 2026](/publications/#lee2026longitudinal))
+- Switching from pre-packaged to scratch-cooked school meals and children's fruit and vegetable consumption ([_J Sch Health_ 2026](/publications/#chapman2026transitioning))
 - Trends in toddler diet quality, 1999 to 2018 ([_Pediatrics_ 2024](/publications/#zimmer2024trends))
 - `dietaryindex`, an R package for calculating dietary pattern scores ([_AJCN_ 2024](/publications/#zhan2024dietaryindex))
 
